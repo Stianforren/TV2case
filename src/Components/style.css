@@ -1,0 +1,153 @@
+.gallery-image {
+  flex-shrink: 0;
+  position: relative;
+  object-fit:cover;
+  border-radius: 1rem;
+  background: black;
+  transition: transform 0.3s ease;
+}
+.gallery-item {
+  transition: transform 0.3s ease;
+  margin: 0.5rem;
+}
+.gallery-image, .gallery-label {
+  transform-origin: top left;
+}
+.gallery-item:hover .gallery-image,
+.gallery-item:hover .gallery-label {
+  transform: scale(1.02);
+}
+.gallery-header {
+  color: white;
+  font-size: 2rem;
+}
+
+.image-fullscreen {
+  aspect-ratio: 32/9;
+  position: relative;
+  object-fit: cover;
+  height: 30vw;
+  width: 100vw;
+}
+.image-fade-bottom {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height:75%;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0) 0%,
+    #100118 100%
+  );
+  border-radius: 0 0 8px 8px;
+
+}
+.buyButton {
+  color: #100118;
+  background-color: #B2AEFF;
+  position: relative;
+  margin: 1rem 0.25rem 0 0.25rem;
+  font-size: large;
+  border-radius: 10rem;
+}
+.buyButton:hover {
+  background-color: #C8C5FF;
+}
+
+/* .logInButton {
+  color: black;
+  background-color: #B2AEFF;
+  position: relative;
+  margin: 1rem 0.25rem 0 0.25rem;
+} */
+
+.movieTitle {
+  color: white;
+  position: relative;
+}
+.movieDescription {
+  color:white;
+  position: relative;
+}
+.movieInfo {
+  color: #CAC5DD;
+  position: relative;
+}
+.movieInfoContainer{
+  margin: -84px auto 0 2.5rem;
+}
+.imageView-background {
+  height: 120vh;
+  width: 99vw;
+  background-color: #100118;
+}
+.gallery-label {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  background: rgb(103 4 255 / 1);
+  color: white;
+  text-align: center;
+  border-bottom-right-radius: 0.5rem;
+  border-top-left-radius: 1rem;
+  font-size: small;
+  font-weight: bold;
+  padding: 0.5vh 0.5vw;
+}
+
+.ageRating {
+  color:white;
+  border-radius: 0.6rem;
+  padding: 0.2rem 0  0 0.2rem;
+  height: 2rem;
+  width: 2rem;
+  background-color: #261A40;
+  text-align: center;
+}
+
+.movieInfoBox {
+  display: inline-flex;
+  color:white;
+  font-size:medium;
+}
+
+.metaInfo::before{
+    content: "";
+    display: inline-block;
+    margin: 0px 0.8rem;
+    vertical-align: middle;
+    background-color: currentcolor;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+}
+
+.numbered-gallery-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background: transparent;
+  border-radius: 1rem;
+  position: relative;
+  margin: 0.5rem 0;
+  padding-left: 8vw;
+}
+
+.display-number {
+  position: absolute;
+  right:50;
+  top: 10%;
+  transform: translate(-70%);
+  font-size: clamp(250px, 20vw, 500px);       
+  font-weight: 700;
+  color: rgba(256,256,256,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 0.5;
+  pointer-events: none;
+  font-family:'Segoe UI', Tahoma, Verdana, sans-serif
+}
